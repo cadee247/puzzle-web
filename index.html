@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Special Message for You</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="hearts" id="hearts"></div>
+
+    <!-- Puzzle Steps Container -->
+    <div id="steps">
+      <div class="puzzle-step active">
+        <h2>Step 1</h2>
+        <p>What does SQL stand for?</p>
+        <button onclick="nextStep()">Answer: Structured Query Language</button>
+      </div>
+    </div>
+
+    <!-- Final Message -->
+    <div class="puzzle-step" id="final" style="display: none;">
+      <div class="final-message">
+        <h2>🎉 Congratulations! 🎉</h2>
+        <p><strong>You've successfully completed all the coding challenges!</strong></p>
+        <p>Your problem-solving skills and programming knowledge have unlocked this special message from your colleagues and students:</p>
+
+        <!-- Interactive Message Box -->
+        <div class="team-messages" id="message-box" style="display: none;">
+          <h3>📝 Team Messages:</h3>
+          <div class="name-buttons">
+            <button onclick="revealMessage('cadee')">Cadee</button>
+            <button onclick="revealMessage('pierre')">Pierre</button>
+            <button onclick="revealMessage('tom')">Tom</button>
+            <button onclick="revealMessage('ulrich')">Ulrich</button>
+            <button onclick="revealMessage('courts')">Courts</button>
+          </div>
+          <div id="user-message" class="user-message"></div>
+        </div>
+
+        <p>Your expertise in programming, combined with your natural teaching ability, creates an environment where everyone can learn and grow.</p>
+        <p>You don't just write great code – you write great futures.</p>
+        <p>From debugging sessions to code reviews, from algorithm explanations to career guidance, you consistently go above and beyond.</p>
+        <p class="centered-message"><strong>Here's to more coding adventures together! 🚀</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
